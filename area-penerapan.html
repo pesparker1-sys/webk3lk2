@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area Penerapan - K3L TI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/enhance.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar" style="position: relative;">
+      <a href="index.html" class="logo">K3L TI</a>
+      
+      <!-- Tombol Hamburger Mobile -->
+      <div class="menu-toggle" id="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Menu Navigasi Utama -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Materi</a></li>
+        <li><a href="area-penerapan.html" class="active">Area Penerapan</a></li>
+        <li><button id="theme-toggle" class="theme-toggle-btn">🌙 Mode Gelap</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="penerapan-section">
+    <!-- Header Bagian -->
+    <div class="section-header text-center animate-on-scroll">
+      <div class="hero-badge" style="margin: 2.5rem auto 1rem;">
+        <span class="badge-dot"></span>
+        Implementasi Nyata
+      </div>
+      <h1 style="margin-bottom: 0.75rem;">Area Penerapan &amp; Standar K3L TI</h1>
+      <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto 2.5rem;">
+        Sembilan pilar utama keselamatan, kesehatan kerja, dan perlindungan lingkungan di lingkungan akademis dan industri Teknologi Informasi.
+      </p>
+    </div>
+
+    <!-- Grid 9 Pilar Utama K3L TI -->
+    <div class="penerapan-grid">
+      
+      <!-- Pilar 1: Kesehatan Kerja -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">💻</span>
+          <span class="card-tag">Pilar 01</span>
+        </div>
+        <h3>💻 Kesehatan Kerja</h3>
+        <p class="card-desc">
+          Mengatur posisi duduk yang pas, menjaga mata dari radiasi layar monitor agar tidak cepat lelah (CVS), hingga menjaga kesehatan mental dan mengatur waktu istirahat dari gadget.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar1')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 2: Keselamatan Kerja -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">⚡</span>
+          <span class="card-tag">Pilar 02</span>
+        </div>
+        <h3>⚡ Keselamatan Kerja</h3>
+        <p class="card-desc">
+          Mematuhi tata tertib penggunaan lab, menjaga keamanan fisik perangkat server, serta paham apa yang harus dilakukan dan ke mana harus lari saat terjadi situasi darurat.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar2')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 3: Green Computing -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">🌱</span>
+          <span class="card-tag">Pilar 03</span>
+        </div>
+        <h3>🌱 Green Computing</h3>
+        <p class="card-desc">
+          Mengoptimalkan penggunaan daya listrik pada perangkat Komputer/Laptop, memanfaatkan teknologi <em>cloud</em> agar efisien, dan ikut berkontribusi mengurangi jejak karbon digital.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar3')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 4: Pengelolaan Limbah Elektronik -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">♻️</span>
+          <span class="card-tag">Pilar 04</span>
+        </div>
+        <h3>♻️ Pengelolaan E-Waste</h3>
+        <p class="card-desc">
+          Membuang dan mendaur ulang perangkat bekas (seperti baterai, kabel, atau komponen PC yang rusak) secara aman agar tidak merusak lingkungan sekitar.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar4')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 5: Keamanan & Keselamatan Siber -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">🔒</span>
+          <span class="card-tag">Pilar 05</span>
+        </div>
+        <h3>🔒 Keamanan &amp; Keselamatan Siber</h3>
+        <p class="card-desc">
+          Membentengi akun dan data penting dari kejahatan siber, mengenali modus <em>phishing</em>, serta membiasakan penggunaan kata sandi kuat dan verifikasi 2 langkah.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar5')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 6: Keselamatan Kelistrikan & Penataan Kabel -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">🔌</span>
+          <span class="card-tag">Pilar 06</span>
+        </div>
+        <h3>🔌 Keselamatan Kelistrikan</h3>
+        <p class="card-desc">
+          Merapikan kabel agar tidak berantakan (mencegah bahaya tersandung atau korsleting) serta memastikan sistem <em>grounding</em> listrik berjalan aman untuk perangkat.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar6')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 7: Proteksi Kebakaran & Ruangan -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">🧯</span>
+          <span class="card-tag">Pilar 07</span>
+        </div>
+        <h3>🧯 Proteksi Kebakaran</h3>
+        <p class="card-desc">
+          Menyediakan pemadam APAR khusus (jenis CO2) yang aman untuk alat elektronik, memasang sensor asap, dan membatasi akses ke ruangan sensitif.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar7')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 8: Tanggap Darurat & Backup Data -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">🚨</span>
+          <span class="card-tag">Pilar 08</span>
+        </div>
+        <h3>🚨 Tanggap Darurat &amp; Backup</h3>
+        <p class="card-desc">
+          Rutin melakukan <em>backup</em> data penting agar tidak hilang saat komputer rusak, serta paham langkah penyelamatan diri saat terjadi bencana seperti gempa atau kebakaran.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar8')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pilar 9: Budaya & Kebiasaan K3L -->
+      <div class="penerapan-card animate-on-scroll">
+        <div class="card-top">
+          <span class="card-icon">📋</span>
+          <span class="card-tag">Pilar 09</span>
+        </div>
+        <h3>📋 Budaya &amp; Kebiasaan K3L</h3>
+        <p class="card-desc">
+          Membangun kepedulian bersama dengan rutin mengadakan sosialisasi K3L dan selalu mengecek potensi bahaya di lingkungan kerja/kampus secara berkala.
+        </p>
+        <button class="btn-detail" onclick="openModal('modal-pilar9')">
+          <span>Baca Detail</span>
+          <span class="arrow">&rarr;</span>
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- MODAL POPUP CONTAINER (9 PILAR) -->
+  
+  <!-- Modal Pilar 1 -->
+  <div id="modal-pilar1" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar1')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">💻</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 01</span>
+          <h2 class="modal-title">Kesehatan Kerja</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Menjaga Postur &amp; Kesehatan Saat Bekerja</h3>
+        <p>Penggunaan komputer dalam durasi panjang berisiko menyebabkan gangguan fisik dan mental jika tidak dikelola dengan benar.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Ergonomi Komputer:</strong> Atur tinggi kursi agar siku membentuk sudut 90°, kaki menapak lantai, dan bagian atas monitor sejajar dengan garis mata.</li>
+          <li><strong>Pencegahan CVS (Computer Vision Syndrome):</strong> Menerapkan Aturan 20-20-20 (setiap 20 menit bekerja, alihkan pandangan ke objek sejauh 20 kaki / 6 meter selama 20 detik).</li>
+          <li><strong>Kesehatan Mental &amp; Screen Time:</strong> Mengambil jeda istirahat teratur saat sesi koding panjang untuk mencegah stres berlebih dan kelelahan mental.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (CVS & Ergonomi Layar):</strong></div>
+          <a href="https://journal.universitaspahlawan.ac.id/index.php/jkt/article/view/44615" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Az-Zahro (2025) — Faktor Kejadian Computer Vision Syndrome (Jurnal Kesehatan Tambusai) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 2 -->
+  <div id="modal-pilar2" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar2')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">⚡</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 02</span>
+          <h2 class="modal-title">Keselamatan Kerja</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Aturan Aman di Lab Komputer &amp; Ruang Server</h3>
+        <p>Keselamatan kerja berfokus pada pencegahan kecelakaan fisik dan kerusakan fasilitas komputer.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>SOP Laboratorium:</strong> Melarang membawa makanan dan minuman di dekat meja PC untuk menghindari risiko tumpahan cairan ke komponen elektronik.</li>
+          <li><strong>Keamanan Ruang Server:</strong> Pengaturan suhu pendingin ruangan (AC) secara optimal dan proteksi akses fisik hanya untuk personil berizin.</li>
+          <li><strong>Tanggap Darurat Evakuasi:</strong> Memahami denah jalur evakuasi gedung, penandaan titik kumpul (Assembly Point), serta prosedur penanganan jika terjadi keadaan darurat.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Keselamatan Lab Komputer):</strong></div>
+          <a href="https://journal.ummat.ac.id/index.php/jmm/article/download/43839/pdf" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Wibowo, dkk. (2026) — Keamanan & Keselamatan Laboratorium Komputer (JMM) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 3 -->
+  <div id="modal-pilar3" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar3')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">🌱</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 03</span>
+          <h2 class="modal-title">Green Computing</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Penerapan Komputasi Ramah Lingkungan</h3>
+        <p>Upaya untuk meminimalkan dampak lingkungan akibat konsumsi daya perangkat TI dan infrastruktur digital.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Efisiensi Daya:</strong> Mengaktifkan fitur hemat energi (Sleep/Hibernate) otomatis saat komputer tidak digunakan.</li>
+          <li><strong>Optimalisasi Infrastruktur:</strong> Menggunakan server berbasis cloud dan perangkat keras bersertifikasi hemat energi.</li>
+          <li><strong>Pengurangan Jejak Karbon:</strong> Mematikan seluruh perangkat komputer, LCD projector, dan pendingin ruangan setelah jam operasional selesai.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Green Computing & Kebijakan Hijau):</strong></div>
+          <a href="http://jak.lan.go.id/jurnalpusaka/article/view/818" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Jurnal Pusaka LAN RI (2025) — Green Policy Pengelolaan Sampah Elektronik &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 4 -->
+  <div id="modal-pilar4" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar4')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">♻️</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 04</span>
+          <h2 class="modal-title">Pengelolaan Limbah Elektronik</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Penanganan E-Waste Secara Aman</h3>
+        <p>Komponen elektronik bekas mengandung bahan berbahaya dan beracun (B3) yang memerlukan penanganan khusus.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Pemisahan Sampah Digital:</strong> Memisahkan limbah baterai, kabel, komponen motherboard, dan monitor dari sampah organik/anorganik umum.</li>
+          <li><strong>Daur Ulang &amp; Refurbishment:</strong> Memanfaatkan kembali komponen PC yang masih berfungsi atau menyalurkan e-waste ke pihak pengolah terlisensi.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Pengelolaan E-Waste):</strong></div>
+          <a href="http://jak.lan.go.id/jurnalpusaka/article/view/818" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Jurnal Pusaka LAN RI (2025) — Green Policy untuk Pengelolaan Sampah Elektronik di Indonesia &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 5 -->
+  <div id="modal-pilar5" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar5')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">🔒</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 05</span>
+          <h2 class="modal-title">Keamanan &amp; Keselamatan Siber</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Proteksi Data &amp; Kesadaran Siber</h3>
+        <p>Keselamatan di era digital mencakup perlindungan aset informasi dan identitas pengguna dari ancaman kejahatan siber.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Autentikasi Aman:</strong> Menggunakan kombinasi kata sandi yang kuat dan mengaktifkan Two-Factor Authentication (2FA).</li>
+          <li><strong>Kewaspadaan Phishing:</strong> Mengidentifikasi email/pesan mencurigakan serta menghindari unduhan dari sumber tak terpercaya.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Kesadaran Keamanan Siber):</strong></div>
+          <a href="https://ejournal.edutechjaya.com/index.php/komprehensif/article/view/1988" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Harahap, dkk. (2026) — Kesadaran Terhadap Ancaman Keamanan Siber di Era Digital (Jurnal Komprehensif) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 6 -->
+  <div id="modal-pilar6" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar6')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">🔌</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 06</span>
+          <h2 class="modal-title">Keselamatan Kelistrikan</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Penataan Kabel &amp; Keamanan Instalasi Listrik</h3>
+        <p>Instalasi kelistrikan yang buruk di area kerja komputer dapat menjadi sumber bahaya utama tersandung dan korsleting.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Cable Management:</strong> Penggunaan cable ducting atau pelindung kabel agar tidak melintang berantakan di lantai.</li>
+          <li><strong>Grounding &amp; UPS:</strong> Memastikan seluruh stopkontak memiliki grounding yang aman dan memakai UPS untuk mencegah kejutan listrik berlebih saat listrik padam.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Keselamatan Fasilitas & Kelistrikan Lab):</strong></div>
+          <a href="https://journal.ummat.ac.id/index.php/jmm/article/download/43839/pdf" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Wibowo, dkk. (2026) — Sistem Smart Laboratory untuk Keamanan & Keselamatan Lab Komputer (JMM) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 7 -->
+  <div id="modal-pilar7" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar7')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">🧯</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 07</span>
+          <h2 class="modal-title">Proteksi Kebakaran</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Sistem Pencegahan &amp; Pemadam Kebakaran Alat Listrik</h3>
+        <p>Kebakaran pada peralatan elektronik membutuhkan penanganan khusus tanpa menggunakan media air.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>APAR CO2 (Karbon Dioksida):</strong> Menyediakan tabung APAR khusus kelistrikan (Kelas C) di laboratorium dan ruang server yang aman bagi perangkat sensitif.</li>
+          <li><strong>Detektor Asap:</strong> Pemasangan smoke detector terintegrasi untuk mendeteksi potensi percikan api sedini mungkin.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Tanggap Darurat & Kebakaran):</strong></div>
+          <a href="https://jurnal.unived.ac.id/index.php/jdm/article/download/12303/8860/" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Simulasi K3 untuk Pembentukan Emergency Response Team (Jurnal Unived, 2026) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 8 -->
+  <div id="modal-pilar8" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar8')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">🚨</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 08</span>
+          <h2 class="modal-title">Tanggap Darurat &amp; Backup Data</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Kesiapsiagaan Bencana &amp; Disaster Recovery</h3>
+        <p>Perencanaan kontinjensi untuk melindungi jiwa manusia serta data penting saat timbul bencana.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Pencadangan Data Otomatis:</strong> Menerapkan skema backup data rutin (prinsip 3-2-1) agar data aman saat terjadi kerusakan hardware.</li>
+          <li><strong>Simulasi Evakuasi:</strong> Pelatihan penyelematan diri berkala bagi civitas akademika saat menghadapi ancaman gempa bumi atau kebakaran gedung.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Tanggap Darurat & Kesiapsiagaan):</strong></div>
+          <a href="https://jurnal.unived.ac.id/index.php/jdm/article/download/12303/8860/" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Simulasi K3 untuk Pembentukan Emergency Response Team (Jurnal Unived, 2026) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Modal Pilar 9 -->
+  <div id="modal-pilar9" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeModal('modal-pilar9')">&times;</button>
+      <div class="modal-header">
+        <div class="icon-box">📋</div>
+        <div>
+          <span class="modal-bab-tag">PILAR 09</span>
+          <h2 class="modal-title">Budaya &amp; Kebiasaan K3L</h2>
+        </div>
+      </div>
+      <hr class="modal-divider" />
+      <div class="modal-body">
+        <h3>Edukasi &amp; Penegakan Standar K3L</h3>
+        <p>Kesadaran kolektif untuk menciptakan lingkungan kerja dan belajar yang aman serta sehat secara berkelanjutan.</p>
+        <ul style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.8;">
+          <li><strong>Inspeksi Rutin:</strong> Pengecekan berkala terhadap kelayakan kabel, alat pemadam, serta kebersihan ruangan lab.</li>
+          <li><strong>Sosialisasi K3L:</strong> Mengadakan sesi pengenalan standar K3L secara berkala bagi mahasiswa baru dan pengguna fasilitas lab.</li>
+        </ul>
+              <div class="bubble-ref-box" style="margin-top: 1rem;">
+          <div><strong>Referensi Jurnal (Ergonomi Sistem Kerja & Kesehatan Mental):</strong></div>
+          <a href="https://jurnal.umsu.ac.id/index.php/RELE/article/view/15454" target="_blank" rel="noopener noreferrer" class="bubble-ref-link">
+            📄 Saragih, Adam, & Maslihan (2023) — Ergonomi Sistem Kerja & Kesehatan Mental Pengguna VDT (RELE) &nearr;
+          </a>
+        </div>
+</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Teknologi Informasi.</p>
+  </footer>
+
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/ui.js"></script>
+</body>
+</html>

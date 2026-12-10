@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materi K3 — Keselamatan &amp; Kesehatan Kerja | K3L TI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/enhance.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar" style="position: relative;">
+      <a href="index.html" class="logo">K3L TI</a>
+      
+      <!-- Tombol Hamburger Mobile -->
+      <div class="menu-toggle" id="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Menu Navigasi Utama -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html" class="active">Materi</a></li>
+        <li><a href="area-penerapan.html">Area Penerapan</a></li>
+        <li><button id="theme-toggle" class="theme-toggle-btn">🌙 Mode Gelap</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="profil-container">
+    
+    <!-- Hero Header Materi -->
+    <section class="profil-hero animate-on-scroll">
+      <div class="hero-badge" style="margin: 0 auto 1rem;">
+        <span class="badge-dot"></span>
+        Materi Dasar &amp; Penerapan K3L di Lingkungan TI
+      </div>
+      <h1>Materi <span class="highlight-text">Keselamatan &amp; Kesehatan Kerja</span></h1>
+      <p>Pelajari pengertian, tujuan, prosedur, hierarki pengendalian, alat pelindung diri (APD), rambu, serta makna logo K3.</p>
+    </section>
+
+    <!-- Bagian Materi Bergelembung -->
+    <section class="profil-section animate-on-scroll">
+      <h2 class="section-title">Topik Utama K3 — Klik untuk Detail</h2>
+
+      <div class="grid-3">
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('landasan')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('landasan');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">📜</span>
+            <span class="materi-bubble-pill">Materi 01</span>
+          </div>
+          <h3>Pengertian K3</h3>
+          <p>Definisi Keselamatan dan Kesehatan Kerja menurut UU No. 1 Tahun 1970 serta penerapannya di lingkungan kerja dan laboratorium TI.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('laboratorium')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('laboratorium');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">🎯</span>
+            <span class="materi-bubble-pill">Materi 02</span>
+          </div>
+          <h3>Tujuan Penerapan K3</h3>
+          <p>Lima tujuan utama K3: melindungi tenaga kerja, menjamin sumber produksi, meningkatkan produktivitas, dan menciptakan lingkungan kerja yang aman.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('ergonomi')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('ergonomi');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">📋</span>
+            <span class="materi-bubble-pill">Materi 03</span>
+          </div>
+          <h3>Prosedur &amp; Hierarki Pengendalian</h3>
+          <p>Alur penerapan K3 dan lima tingkat hierarki pengendalian risiko: eliminasi, substitusi, rekayasa, administratif, hingga APD.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('lingkungan')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('lingkungan');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">🦺</span>
+            <span class="materi-bubble-pill">Materi 04</span>
+          </div>
+          <h3>Alat Pelindung Diri (APD)</h3>
+          <p>Jenis-jenis APD penting: helm, kacamata, masker, sarung tangan, sepatu keselamatan, rompi reflektif, dan body harness beserta fungsinya.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('darurat')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('darurat');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">🚨</span>
+            <span class="materi-bubble-pill">Materi 05</span>
+          </div>
+          <h3>Rambu K3 &amp; Tanggap Darurat</h3>
+          <p>Empat jenis rambu (larangan, peringatan, wajib, aman) serta langkah-langkah menghadapi kebakaran dan keadaan darurat.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+
+        <div class="card materi-bubble-card animate-on-scroll" onclick="openMateriBubble('budaya')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMateriBubble('budaya');}">
+          <div class="materi-bubble-top">
+            <span class="card-icon" style="margin-bottom:0;">⚙️</span>
+            <span class="materi-bubble-pill">Materi 06</span>
+          </div>
+          <h3>Makna Logo K3 &amp; Budaya Keselamatan</h3>
+          <p>Arti simbol logo K3 (palang, warna hijau-putih, roda gigi 11) dan pentingnya membangun budaya keselamatan di tempat kerja.</p>
+          <span class="materi-bubble-cta">🫧 Selengkapnya</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Link Referensi Sesuai Materi yang Dimasukkan (Sumber K3L UB) 
+    <section class="profil-section animate-on-scroll">
+      <h2 class="section-title">2. Tautan Jurnal Ilmiah Sesuai Materi (Akses Terbuka)</h2>
+      <div class="source-container">
+        <ul class="source-list">
+          <li>
+            <a href="https://jurnal.umsu.ac.id/index.php/RELE/article/view/15454" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-01]</span>
+              <div class="source-text">
+                <strong>Materi 01 — Ergonomi Sistem Kerja &amp; Kesehatan Mental VDT:</strong> Saragih, Y., Adam, J., &amp; Maslihan. <em>Pengaruh Penerapan Ergonomi pada Sistem Kerja terhadap Kesehatan Mental Pekerja Pengguna Visual Display Terminal</em>. RELE (Rekayasa Elektrikal dan Energi), Vol. 6, No. 1 (2023).
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://journal.ummat.ac.id/index.php/jmm/article/download/43839/pdf" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-02]</span>
+              <div class="source-text">
+                <strong>Materi 02 — Keamanan &amp; Keselamatan Laboratorium Komputer:</strong> Wibowo, F., dkk. <em>Penerapan dan Pelatihan Sistem Smart Laboratory Berbasis Internet of Things untuk Meningkatkan Keamanan dan Keselamatan Laboratorium Komputer</em>. Jurnal Masyarakat Mandiri (JMM), Vol. 10, No. 6 (2026).
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://journal.universitaspahlawan.ac.id/index.php/jkt/article/view/44615" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-03]</span>
+              <div class="source-text">
+                <strong>Materi 03 — Faktor Kejadian Computer Vision Syndrome (CVS):</strong> Az-Zahro, A. M. D. <em>Faktor yang Memengaruhi Kejadian Computer Vision Syndrome (CVS): Literature Review</em>. Jurnal Kesehatan Tambusai, Vol. 6, No. 2 (2025).
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="http://jak.lan.go.id/jurnalpusaka/article/view/818" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-04]</span>
+              <div class="source-text">
+                <strong>Materi 04 — Green Computing &amp; Pengelolaan Sampah Elektronik (E-Waste):</strong> Jurnal Pusaka (LAN RI). <em>Green Policy untuk Pengelolaan Sampah Elektronik di Indonesia</em> (2025) &amp; kajian mitigasi e-waste melalui <em>Green Computing</em>.
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://jurnal.unived.ac.id/index.php/jdm/article/download/12303/8860/" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-05]</span>
+              <div class="source-text">
+                <strong>Materi 05 — Simulasi K3 &amp; Tanggap Darurat:</strong> <em>Simulasi K3 untuk Pembentukan Emergency Response Team</em> (Jurnal Unived, 2026) — penanganan kebakaran sederhana, sengatan listrik, dan pertolongan pertama.
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://ejournal.edutechjaya.com/index.php/komprehensif/article/view/1988" target="_blank" rel="noopener noreferrer" class="source-link">
+              <span class="source-num">[J-06]</span>
+              <div class="source-text">
+                <strong>Materi 06 — Kesadaran Keamanan Siber &amp; Budaya Keselamatan Digital:</strong> Harahap, N. F., dkk. <em>Analisis Kesadaran Mahasiswa Terhadap Ancaman Keamanan Siber di Era Digital</em>. Jurnal Komprehensif, Vol. 4, No. 1 (2026).
+              </div>
+              <span class="source-icon">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>-->
+
+  <!-- GELEMBUNG BESAR PERNYATAAN MATERI -->
+  <div id="pilar-bubble-backdrop" class="bubble-backdrop" aria-hidden="true">
+    <div class="big-bubble-box" role="dialog" aria-modal="true" aria-labelledby="bubble-title">
+      <button type="button" class="bubble-close-btn" onclick="closePilarBubble()" aria-label="Tutup gelembung">&times;</button>
+      <div class="bubble-header">
+        <div id="bubble-icon" class="bubble-emoji">📜</div>
+        <div>
+          <div id="bubble-tag" class="bubble-kicker">Materi K3L TI</div>
+          <h3 id="bubble-title" class="bubble-title">Landasan Kebijakan &amp; SMK3</h3>
+        </div>
+      </div>
+      <div class="bubble-statement-box">
+        <div class="bubble-statement-label">Pernyataan Materi</div>
+        <p id="bubble-statement" class="bubble-statement-text"></p>
+      </div>
+      <ul id="bubble-points" class="bubble-points"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Teknologi Informasi</p>
+  </footer>
+
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/ui.js"></script>
+</body>
+</html>
